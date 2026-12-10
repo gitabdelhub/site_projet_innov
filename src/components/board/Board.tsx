@@ -164,7 +164,7 @@ export const Board = ({
           files.map((file, c) => {
             const sq = `${file}${rank}`;
             const piece = board[8 - rank][file.charCodeAt(0) - 97];
-            const light = (file.charCodeAt(0) - 97 + rank) % 2 === 1;
+            const light = (file.charCodeAt(0) - 97 + rank) % 2 === 0;
             const isLast = lastMove && (lastMove.from === sq || lastMove.to === sq);
             const isSel = selected === sq;
             const isTarget = targets.has(sq);
