@@ -203,7 +203,7 @@ export const GameReview = ({
 
   return (
     <div className="grid lg:grid-cols-[minmax(0,1fr)_380px] gap-4 lg:gap-6 items-start">
-      <div className="flex flex-col gap-3 min-w-0">
+      <div className="flex flex-col gap-3 min-w-0 w-full max-w-[min(100%,max(280px,calc(100vh-210px)))] lg:max-w-[min(640px,max(280px,calc(100vh-210px)))] mx-auto lg:sticky lg:top-20">
         <div className="flex gap-2 items-stretch">
           <EvalBar score={pos?.score ?? null} cp={pos?.cp ?? 0} orientation={flipped ? 'b' : 'w'} loading={!analysis} />
           <div className="flex-1 min-w-0">
